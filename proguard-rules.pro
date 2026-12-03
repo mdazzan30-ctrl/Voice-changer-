@@ -1,0 +1,2 @@
+-keep class com.sahilmodz.voicechanger.audio.** { *; }
+-keep class com.sahilmodz.voicechanger.root.** { *; }
